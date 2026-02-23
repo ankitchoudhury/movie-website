@@ -1,0 +1,68 @@
+* {
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 20% 60% 20%;
+    background-color:#161616;
+    color:
+        rgb(255, 255, 255);
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+.child2 {
+    border-left: 1px solid whitesmoke;
+    border-right: 1px solid whitesmoke;
+    overflow-y: scroll;
+    padding: 30px;
+    height: 100vh;
+}
+
+.banner>img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 30px;
+    margin-top: 10px;
+}
+
+.movies-for-you {
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    margin-bottom: 30px;
+}
+
+.card {
+    min-width: 150px;
+    height: 200px;
+    overflow: hidden;
+    object-fit: cover;
+
+}
+
+.card img {
+    width: 100%;
+    height: inherit;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 30px;
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
